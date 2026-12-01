@@ -17,6 +17,9 @@ I made it because "Minecraft but if I say X…" videos are the funniest thing on
 - **Quiet:** monsters can hear your voice. The louder you talk, the farther it carries. Screaming calls something out of the dark.
 - **Vanish:** say any block's name and every block of that kind in your chunk disappears, from bedrock to the sky.
 - **Summon:** say a mob's name and it appears in front of you.
+- **Give (new in 1.1.0):** say it, you get it. Say any item's name and a full stack lands in your inventory.
+- **Power word (new in 1.1.0):** one word is secretly OP. Whoever says it gets 30 seconds of super strength, speed and more, then a new secret word is drawn.
+- **Word triggers (new in 1.1.0):** link a word to one exact penalty, for your own "if I say X, Y happens" video: `/blurt trigger add lightning earth`, then say "earth".
 
 ## Penalties and rewards
 
@@ -34,22 +37,24 @@ I made it because "Minecraft but if I say X…" videos are the funniest thing on
 
 ## Commands (op or single player)
 
-`/blurt start [pool] [seconds]` · `/blurt rules [seconds] [rule seconds]` · `/blurt secrets` · `/blurt overused` · `/blurt quiet` · `/blurt vanish` · `/blurt summon` · `/blurt custom word, word, …` · `/blurt stop` · `/blurt stats` · `/blurt top`
+`/blurt start [pool] [seconds]` · `/blurt rules [seconds] [rule seconds]` · `/blurt secrets` · `/blurt overused` · `/blurt quiet` · `/blurt vanish` · `/blurt summon` · `/blurt give` · `/blurt power [pool]` · `/blurt trigger add <penalty> <word>` · `/blurt triggers` · `/blurt custom word, word, …` · `/blurt stop` · `/blurt stats` · `/blurt top`
+
+Making a video? Ready-made "Minecraft, but if I say…" ideas with one command each: https://spicesfire.com/blurt/creators/
 
 Server owners can tune everything in `config/blurt-server.json`: penalties on/off, round length, cooldown, "everyone pays" mode, free warnings for younger players, a custom penalty command and more.
 
 ## Good to know
 
-- **Requires Blurt Core** (the speech engine) and, on Fabric, Fabric API.
+- **Requires Blurt Core 1.1.0** (the speech engine) and, on Fabric, Fabric API. Both are on https://spicesfire.com/blurt/ (also one zip per version with both jars).
 - Install on **both client and server**. Players without the mod can still join, they just can't be heard.
-- The first round downloads the speech model once (190 MB, from Hugging Face). Press **J** to pick your microphone, the voice language and the quality.
+- The speech model is built into Blurt Core: it works offline right after install, and the game never downloads anything. Press **J** to pick your microphone, the voice language and the quality (a better model and NVIDIA GPU speed-up are optional, see https://spicesfire.com/blurt/gpu/).
 - Works with **Simple Voice Chat** if you have it (one microphone for both mods), and perfectly fine without it.
 - Wear headphones: penalties are loud, and you don't want your speakers to say the word for you.
 - Made for friends and streams, not for competitive servers.
 
 ## Download
 
-Each Minecraft version needs **two jars: Blurt and Blurt Core**. Grab both from the [latest release](https://github.com/SpicesFire/Blurt/releases/latest), or the one `blurt-bundle-….zip` for your loader (unzip it and put both jars in your `mods` folder). The same files, with SHA-256 checksums, are on **https://spicesfire.com/blurt/**. Modrinth and CurseForge pages are in review.
+Each Minecraft version needs **two jars: Blurt and Blurt Core**. Grab both (Blurt 1.1.0 + Blurt Core 1.1.0) from the [latest release](https://github.com/SpicesFire/Blurt/releases/latest), or the one `blurt-bundle-….zip` for your loader (unzip it and put both jars in your `mods` folder). The same files, with SHA-256 checksums, are on **https://spicesfire.com/blurt/**. Also on [CurseForge](https://www.curseforge.com/minecraft/mc-mods/blurt) (Blurt Core is still in review there).
 
 | Loader | Minecraft | Java | Needs |
 |---|---|---|---|
