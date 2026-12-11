@@ -54,7 +54,7 @@ Server owners can tune everything in `config/blurt-server.json`: penalties on/of
 
 ## Download
 
-Each Minecraft version needs **two jars: Blurt and Blurt Core**. Grab both (Blurt 1.1.0 + Blurt Core 1.1.0) from the [latest release](https://github.com/SpicesFire/Blurt/releases/latest), or the one `blurt-bundle-….zip` for your loader (unzip it and put both jars in your `mods` folder). The same files, with SHA-256 checksums, are on **https://spicesfire.com/blurt/**. Also on [CurseForge](https://www.curseforge.com/minecraft/mc-mods/blurt) (Blurt Core is still in review there).
+Each Minecraft version needs **two jars: Blurt and Blurt Core**. Grab both (Blurt 1.1.0 + Blurt Core 1.1.0) from the [latest release](https://github.com/SpicesFire/Blurt/releases/latest), or the one `blurt-bundle-….zip` for your loader (unzip it and put both jars in your `mods` folder). The same files, with SHA-256 checksums, are on **https://spicesfire.com/blurt/**. Also on CurseForge: [Blurt](https://www.curseforge.com/minecraft/mc-mods/blurt) and [Blurt Core](https://www.curseforge.com/minecraft/mc-mods/blurt-core).
 
 | Loader | Minecraft | Java | Needs |
 |---|---|---|---|
